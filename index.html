@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,user-scalable=no"
+    />
+    <title>Wreck Room • Fortress Duel</title>
+    <script type="module" crossorigin src="./assets/index-B-wlOfsR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CExPi1o-.css">
+  </head>
+  <body>
+    <header>
+      <div id="brand">
+        <svg viewBox="0 0 48 48" fill="currentColor">
+          <path
+            d="M2 12 24 0 46 12 36 18 24 12 13 18ZM2 15 12 21V32L22 38V48L2 36ZM46 15 36 21V32L26 38V48L46 36ZM15 23 24 18 33 23 24 29Z"
+          /></svg
+        >WRECK<span>ROOM</span>
+      </div>
+      <div id="hud">
+        <div class="team">
+          <section>
+            YOU
+            <div id="p0"></div>
+          </section>
+          <b id="s0">0</b>
+        </div>
+        <div id="clock">
+          <small id="round">ROUND 1</small><strong id="time">01:00</strong>
+        </div>
+        <div class="team rival">
+          <b id="s1">0</b>
+          <section id="enemy">
+            <span id="name">CPU</span>
+            <div id="p1"></div>
+          </section>
+        </div>
+      </div>
+      <nav>
+        <button id="sound" aria-label="Mute"></button
+        ><button id="pause" aria-label="Game menu">
+          <i data-lucide="pause"></i>
+        </button>
+      </nav>
+    </header>
+    <footer>
+      <button id="help"><i data-lucide="circle-help"></i>How to play</button>
+      <div id="actions"></div>
+      <button id="private"><i data-lucide="users"></i>Private duel</button>
+    </footer>
+    <dialog>
+      <button id="close" aria-label="Close">×</button>
+      <main></main>
+    </dialog>
+  </body>
+</html>
